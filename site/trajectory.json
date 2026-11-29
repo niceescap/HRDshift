@@ -647,6 +647,10 @@
     {
       "date": "2026-11-28",
       "valeur": 31.8
+    },
+    {
+      "date": "2026-11-29",
+      "valeur": 29.8
     }
   ],
   "price": [
@@ -2237,7 +2241,14 @@
       "hai": 27.8,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "texte": "L'industrialisation des humano\u00efdes s'acc\u00e9l\u00e8re : 97 % des exp\u00e9ditions mondiales sont chinoises au premier semestre et Apptronik renforce sa direction commerciale. Ces signaux de production concr\u00e8te prouvent que le robot humano\u00efde devient un outil au service des op\u00e9rateurs manuels hautement qualifi\u00e9s. L'avenir robotique est d\u00e9j\u00e0 sur le terrain.",
+      "hai": 29.8,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-11-28T21:01:02.919279"
+  "generated": "2026-11-29T07:00:53.527411"
 }
