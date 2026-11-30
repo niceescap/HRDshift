@@ -651,6 +651,10 @@
     {
       "date": "2026-11-29",
       "valeur": 29.4
+    },
+    {
+      "date": "2026-11-30",
+      "valeur": 25.6
     }
   ],
   "price": [
@@ -2248,7 +2252,14 @@
       "hai": 29.8,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "texte": "Aucun d\u00e9ploiement humano\u00efde direct cette semaine, mais l'\u00e9cosyst\u00e8me s'emballe : logistique autonome, IA embarqu\u00e9e, fret \u00e9lectrique. Chaque avanc\u00e9e pr\u00e9pare le terrain pour l'op\u00e9rateur augment\u00e9. L'industrialisation des humano\u00efdes avance, silencieuse et in\u00e9luctable.",
+      "hai": 25.6,
+      "tendance": "\u2192",
+      "date_edito": ""
     }
   },
-  "generated": "2026-11-29T21:01:21.905000"
+  "generated": "2026-11-30T07:00:53.787878"
 }
