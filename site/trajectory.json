@@ -659,6 +659,10 @@
     {
       "date": "2026-12-01",
       "valeur": 28.5
+    },
+    {
+      "date": "2026-12-02",
+      "valeur": 26.8
     }
   ],
   "price": [
@@ -2270,7 +2274,14 @@
       "hai": 35.2,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "texte": "Les humano\u00efdes quittent les laboratoires pour entrer dans le calcul \u00e9conomique des entreprises. Entre analyses de co\u00fbt et premiers achats, l'industrialisation acc\u00e9l\u00e8re : une aubaine pour les op\u00e9rateurs manuels hautement qualifi\u00e9s, bient\u00f4t second\u00e9s par des machines sur les t\u00e2ches p\u00e9nibles. L'\u00e8re du compagnon robotique au service de l'expertise humaine commence maintenant.",
+      "hai": 26.8,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-01T21:01:20.319001"
+  "generated": "2026-12-02T07:01:06.212173"
 }
