@@ -663,6 +663,10 @@
     {
       "date": "2026-12-02",
       "valeur": 26.7
+    },
+    {
+      "date": "2026-12-03",
+      "valeur": 32.7
     }
   ],
   "price": [
@@ -2281,7 +2285,14 @@
       "hai": 26.8,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "texte": "Unitree Superman et la reprise de 272% du factory floor portent le HAI \u00e0 32,7/100, acc\u00e9l\u00e9rant l\u2019industrialisation des robots humano\u00efdes.",
+      "hai": 32.7,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-02T21:00:45.607154"
+  "generated": "2026-12-03T07:04:11.573395"
 }
