@@ -667,6 +667,10 @@
     {
       "date": "2026-12-03",
       "valeur": 28.9
+    },
+    {
+      "date": "2026-12-04",
+      "valeur": 29.6
     }
   ],
   "price": [
@@ -2292,7 +2296,14 @@
       "hai": 32.7,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "texte": "Les humano\u00efdes quittent le laboratoire : Unitree les rend accessibles sous les 5 000 $ tandis qu\u2019Hexagon les entra\u00eene d\u00e9j\u00e0 chez Schaeffler. L\u2019\u00e8re des op\u00e9rateurs qualifi\u00e9s second\u00e9s par des co\u00e9quipiers robotiques est d\u00e9sormais un calendrier, pas une promesse.",
+      "hai": 29.6,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-03T21:02:39.850255"
+  "generated": "2026-12-04T07:01:22.113480"
 }
