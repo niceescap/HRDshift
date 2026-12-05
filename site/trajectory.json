@@ -671,6 +671,10 @@
     {
       "date": "2026-12-04",
       "valeur": 28.2
+    },
+    {
+      "date": "2026-12-05",
+      "valeur": 37.9
     }
   ],
   "price": [
@@ -2303,7 +2307,14 @@
       "hai": 29.6,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "texte": "Robots humano\u00efdes en forte acc\u00e9l\u00e9ration: +300% de livraisons, validation commerciale, production Tesla, prix mass-market. HAI \u00e0 37,9/100.",
+      "hai": 37.9,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-04T21:01:07.645959"
+  "generated": "2026-12-05T07:07:07.078869"
 }
