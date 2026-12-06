@@ -675,6 +675,10 @@
     {
       "date": "2026-12-05",
       "valeur": 32.1
+    },
+    {
+      "date": "2026-12-06",
+      "valeur": 28.5
     }
   ],
   "price": [
@@ -2314,7 +2318,14 @@
       "hai": 37.9,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "texte": "L'industrialisation des humano\u00efdes acc\u00e9l\u00e8re : AgiBot domine les exp\u00e9ditions mondiales au premier semestre 2026 et la Chine lance la validation commerciale d'un march\u00e9 \u00e0 15 milliards de yuans. Les retards sur Optimus ne sont que des bruits de fond. Les robots humano\u00efdes sortent des laboratoires pour rejoindre les op\u00e9rateurs qualifi\u00e9s sur le terrain.",
+      "hai": 28.5,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-05T21:01:10.554267"
+  "generated": "2026-12-06T14:01:33.028807"
 }
