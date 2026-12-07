@@ -679,6 +679,10 @@
     {
       "date": "2026-12-06",
       "valeur": 29.2
+    },
+    {
+      "date": "2026-12-07",
+      "valeur": 27.6
     }
   ],
   "price": [
@@ -2325,7 +2329,14 @@
       "hai": 28.5,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "texte": "Unitree donne enfin un prix de march\u00e9 \u00e0 l\u2019humano\u00efde, pendant qu\u2019un mod\u00e8le \u00e0 1 688 $ promet des livraisons d\u00e8s cet automne et que Schaeffler pr\u00e9pare des r\u00e9ducteurs de s\u00e9rie pour 2027. Le signal n\u2019est plus seulement m\u00e9diatique : la cha\u00eene industrielle et les co\u00fbts commencent \u00e0 se structurer. On reste dans les prototypes cr\u00e9dibles, mais la bascule commerciale se rapproche.",
+      "hai": 27.6,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-06T21:06:03.290849"
+  "generated": "2026-12-07T07:01:10.418719"
 }
