@@ -687,6 +687,10 @@
     {
       "date": "2026-12-08",
       "valeur": 28.6
+    },
+    {
+      "date": "2026-12-09",
+      "valeur": 27.5
     }
   ],
   "price": [
@@ -2347,7 +2351,14 @@
       "hai": 25.38,
       "tendance": "\u2192",
       "date_edito": ""
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "texte": "L'index HAI franchit la barre des 27.5 points, port\u00e9 par l'annonce commerciale d'un nouveau secteur de robots humano\u00efdes et la progression de la production Optimus. Ces signaux confirment le passage progressif des robots du prototype \u00e0 l'application industrielle, au service des op\u00e9rateurs hautement qualifi\u00e9s qui gagnent en productivit\u00e9 et en s\u00e9curit\u00e9.",
+      "hai": 27.5,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-08T21:01:28.039707"
+  "generated": "2026-12-09T07:02:11.245514"
 }
