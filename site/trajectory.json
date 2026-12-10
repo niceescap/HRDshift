@@ -691,6 +691,10 @@
     {
       "date": "2026-12-09",
       "valeur": 27.3
+    },
+    {
+      "date": "2026-12-10",
+      "valeur": 25.2
     }
   ],
   "price": [
@@ -2358,7 +2362,14 @@
       "hai": 27.5,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "texte": "Investissements massifs et succ\u00e8s de robots humano\u00efdes : l'industrialisation s'acc\u00e9l\u00e8re, mais le HAI reste stable, annon\u00e7ant des pilotes imminents.",
+      "hai": 25.2,
+      "tendance": "\u2192",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-09T21:01:32.431762"
+  "generated": "2026-12-10T07:09:31.500555"
 }
