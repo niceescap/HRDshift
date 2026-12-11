@@ -695,6 +695,10 @@
     {
       "date": "2026-12-10",
       "valeur": 26.8
+    },
+    {
+      "date": "2026-12-11",
+      "valeur": 26.3
     }
   ],
   "price": [
@@ -2369,7 +2373,14 @@
       "hai": 25.2,
       "tendance": "\u2192",
       "date_edito": ""
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "texte": "L'indice d'acc\u00e9l\u00e9ration des robots humano\u00efdes atteint 26.3, en hausse de 1.7 point. Le d\u00e9ploiement en production automobile et les avanc\u00e9es en manipulation confirment la viabilit\u00e9 op\u00e9rationnelle, faisant de ces outils des alli\u00e9s cl\u00e9s pour les op\u00e9rateurs qualifi\u00e9s.",
+      "hai": 26.3,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-10T21:01:44.487450"
+  "generated": "2026-12-11T07:03:23.259794"
 }
