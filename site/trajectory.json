@@ -699,6 +699,10 @@
     {
       "date": "2026-12-11",
       "valeur": 27.4
+    },
+    {
+      "date": "2026-12-12",
+      "valeur": 27.8
     }
   ],
   "price": [
@@ -2380,7 +2384,14 @@
       "hai": 26.3,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "texte": "L'humano\u00efde sort du laboratoire : Unitree valorise sa commercialisation en Bourse et Tesla annonce la vente d'Optimus pour 2026. Les premiers pilotes industriels se concr\u00e9tisent. Les op\u00e9rateurs manuels hautement qualifi\u00e9s auront bient\u00f4t leurs partenaires bip\u00e8des. L'acc\u00e9l\u00e9ration est en marche.",
+      "hai": 27.8,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-11T21:01:00.120545"
+  "generated": "2026-12-12T07:00:56.264580"
 }
