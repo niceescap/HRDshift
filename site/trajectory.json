@@ -703,6 +703,10 @@
     {
       "date": "2026-12-12",
       "valeur": 33.6
+    },
+    {
+      "date": "2026-12-13",
+      "valeur": 26.3
     }
   ],
   "price": [
@@ -2391,7 +2395,14 @@
       "hai": 27.8,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "texte": "Le HAI passe de 24,5 \u00e0 26,3. Les nouvelles cl\u00e9s \u2014 Tesla Optimus Gen\u202f3 avec prix et date, le lancement d\u2019Apptronik dans un entrep\u00f4t physique, le d\u00e9ploiement Texas Instruments sur ses lignes de puces, la pr\u00e9\u2011commande chinoise, les vid\u00e9os de patrouille frontali\u00e8re et le lancement Orbis de Visko \u2014 marquent le passage des prototypes au terrain. L\u2019industrie s\u2019oriente vers une exploitation op\u00e9rationnelle rapide, confirmant une acc\u00e9l\u00e9ration syst\u00e9mique.",
+      "hai": 26.3,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-12T21:01:14.334766"
+  "generated": "2026-12-13T07:01:14.706113"
 }
