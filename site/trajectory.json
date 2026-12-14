@@ -707,6 +707,10 @@
     {
       "date": "2026-12-13",
       "valeur": 33.8
+    },
+    {
+      "date": "2026-12-14",
+      "valeur": 25.6
     }
   ],
   "price": [
@@ -2402,7 +2406,14 @@
       "hai": 26.3,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "texte": "Le Humanoid Acceleration Index franchit le cap des 25,6/100, soit +1,1 point, signe d'une dynamique industrielle incontestable. Entre production chez UBTECH, conversion Optimus de Tesla et pr\u00e9commandes abordables, les robots humano\u00efdes s'imposent comme les alli\u00e9s incontournables des op\u00e9rateurs qualifi\u00e9s, propulsant l'industrie vers une \u00e8re d'efficacit\u00e9 collaborative sans pr\u00e9c\u00e9dent.",
+      "hai": 25.6,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-13T21:01:38.263793"
+  "generated": "2026-12-14T07:03:20.202269"
 }
