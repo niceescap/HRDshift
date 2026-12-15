@@ -711,6 +711,10 @@
     {
       "date": "2026-12-14",
       "valeur": 31.7
+    },
+    {
+      "date": "2026-12-15",
+      "valeur": 30.7
     }
   ],
   "price": [
@@ -2413,7 +2417,14 @@
       "hai": 25.6,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "texte": "La pr\u00e9commande de 1X NEO et le partenariat Figure-Nscale marquent une acc\u00e9l\u00e9ration, port\u00e9e par des exp\u00e9ditions et des investissements. Le HAI atteint 30,7/100.",
+      "hai": 30.7,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-14T21:01:41.423004"
+  "generated": "2026-12-15T07:05:51.572400"
 }
