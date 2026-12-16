@@ -715,6 +715,10 @@
     {
       "date": "2026-12-15",
       "valeur": 28.9
+    },
+    {
+      "date": "2026-12-16",
+      "valeur": 25.2
     }
   ],
   "price": [
@@ -2424,7 +2428,14 @@
       "hai": 30.7,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "texte": "L'indice progresse l\u00e9g\u00e8rement : la Chine monte en cadence de production humano\u00efde \u2014 un signal industriel fort, m\u00eame si l'absorption usine reste le goulot. Lyte l\u00e8ve 165M$ pour la perception, cl\u00e9 de vo\u00fbte de l'autonomie. Les pr\u00e9visions 2040 (26M/an) confirment l'horizon, mais ce sont les signaux de production et de capteurs qui font bouger l'aiguille aujourd'hui. Les fondations s'empilent.",
+      "hai": 25.2,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-15T21:01:29.611536"
+  "generated": "2026-12-16T07:01:23.426205"
 }
