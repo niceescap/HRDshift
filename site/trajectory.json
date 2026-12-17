@@ -719,6 +719,10 @@
     {
       "date": "2026-12-16",
       "valeur": 25.3
+    },
+    {
+      "date": "2026-12-17",
+      "valeur": 26.5
     }
   ],
   "price": [
@@ -2435,7 +2439,14 @@
       "hai": 25.2,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "texte": "Le HAI grimpe \u00e0 26,5, soutenu par des commandes industrielles solides et des partenariats strat\u00e9giques, marquant une adoption acc\u00e9l\u00e9r\u00e9e des robots humano\u00efdes.",
+      "hai": 26.5,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-16T21:02:44.891528"
+  "generated": "2026-12-17T07:01:49.154009"
 }
