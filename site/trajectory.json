@@ -723,6 +723,10 @@
     {
       "date": "2026-12-17",
       "valeur": 28.0
+    },
+    {
+      "date": "2026-12-18",
+      "valeur": 32.5
     }
   ],
   "price": [
@@ -2446,7 +2450,14 @@
       "hai": 26.5,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "texte": "L'industrialisation bascule dans une nouvelle dimension : UBTech inaugure la premi\u00e8re usine o\u00f9 des humano\u00efdes assemblent des humano\u00efdes, bouclant la boucle de l'auto-reproduction manufacturi\u00e8re. XPeng lance la production de masse d'Iron, pendant que les Walker S de UBTech quittent le labo pour la fronti\u00e8re sino-vietnamienne. Boston Dynamics valide l'\u00e9cosyst\u00e8me via Dynamic Creatures. La Chine ne prototype plus, elle d\u00e9ploie \u00e0 l'\u00e9chelle. L'\u00e8re des pilotes industriels est ouverte.",
+      "hai": 32.5,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-17T21:01:07.204270"
+  "generated": "2026-12-18T07:02:12.564862"
 }
