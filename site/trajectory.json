@@ -735,6 +735,10 @@
     {
       "date": "2026-12-20",
       "valeur": 26.1
+    },
+    {
+      "date": "2026-12-21",
+      "valeur": 26.0
     }
   ],
   "price": [
@@ -2479,7 +2483,14 @@
       "hai": 28.0,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "texte": "Le HAI reste stable \u00e0 26, car les r\u00e9cents lancements (Unitree G1+, PUDU D7) et les initiatives de donn\u00e9es (Kinetic Blocks) t\u00e9moignent d\u2019un dynamisme croissant, tandis que les r\u00e9ticences (Hyundai IPO) n\u2019entament pas la progression industrielle.",
+      "hai": 26.0,
+      "tendance": "\u2192",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-20T21:01:18.639278"
+  "generated": "2026-12-21T07:01:23.979775"
 }
