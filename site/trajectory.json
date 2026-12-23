@@ -743,6 +743,10 @@
     {
       "date": "2026-12-22",
       "valeur": 31.1
+    },
+    {
+      "date": "2026-12-23",
+      "valeur": 31.3
     }
   ],
   "price": [
@@ -2501,7 +2505,14 @@
       "hai": 42.0,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "texte": "Le cap des 300 M$ de commandes fermes pour le Digit 5 d'Agility, coupl\u00e9 \u00e0 l'annonce d'une cotation publique, fait basculer le secteur du \u00ab prototype cr\u00e9dible \u00bb \u00e0 la \u00ab pr\u00e9-s\u00e9rie industrielle \u00bb. Ce n'est plus de la R&D, c'est du carnet de commandes. Les 4,9 Md$ investis en robotique en ao\u00fbt 2026 et la premi\u00e8re r\u00e9gulation commerciale (San Mateo) confirment : l'\u00e9cosyst\u00e8me se structure pour l'\u00e9chelle. L'outil arrive pour l'op\u00e9rateur.",
+      "hai": 31.3,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-22T21:01:03.151029"
+  "generated": "2026-12-23T07:01:08.679538"
 }
