@@ -747,6 +747,10 @@
     {
       "date": "2026-12-23",
       "valeur": 33.6
+    },
+    {
+      "date": "2026-12-29",
+      "valeur": 30.2
     }
   ],
   "price": [
@@ -1205,6 +1209,10 @@
     {
       "date": "2026-12-23",
       "valeur": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "valeur": 20000.0
     }
   ],
   "edito_by_date": {
@@ -2516,7 +2524,14 @@
       "hai": 31.3,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "texte": "Les robots humano\u00efdes passent du statut exp\u00e9rimental au march\u00e9 : commandes fermes, dates de livraison et donn\u00e9es de co\u00fbt industriel se multiplient. L'acc\u00e9l\u00e9ration est r\u00e9elle, pr\u00eate \u00e0 transformer les op\u00e9rateurs qualifi\u00e9s.",
+      "hai": 30.24,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-29T14:00:44.624933"
+  "generated": "2026-12-29T16:07:32.389911"
 }
