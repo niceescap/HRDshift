@@ -751,6 +751,10 @@
     {
       "date": "2026-12-29",
       "valeur": 29.4
+    },
+    {
+      "date": "2026-12-30",
+      "valeur": 25.0
     }
   ],
   "price": [
@@ -1212,6 +1216,10 @@
     },
     {
       "date": "2026-12-29",
+      "valeur": 20000.0
+    },
+    {
+      "date": "2026-12-30",
       "valeur": 20000.0
     }
   ],
@@ -2531,7 +2539,14 @@
       "hai": 30.24,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2026-12-30": {
+      "date": "2026-12-30",
+      "texte": "Boston Dynamics ouvre un Metaplant Application Center pour entra\u00eener Atlas, jalon concret de maturation industrielle. L\u2019IFR chiffre \u00e0 environ 7 000 les ventes mondiales d\u2019humano\u00efdes en 2025, tandis que la Chine examine les IPO et interroge la demande. Le HAI progresse modestement, sans bascule d\u2019\u00e9chelle.",
+      "hai": 25.0,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-29T21:00:43.110206"
+  "generated": "2026-12-30T07:00:45.126480"
 }
