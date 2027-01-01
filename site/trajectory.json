@@ -759,6 +759,10 @@
     {
       "date": "2026-12-31",
       "valeur": 25.2
+    },
+    {
+      "date": "2027-01-01",
+      "valeur": 26.8
     }
   ],
   "price": [
@@ -1228,6 +1232,10 @@
     },
     {
       "date": "2026-12-31",
+      "valeur": 20000.0
+    },
+    {
+      "date": "2027-01-01",
       "valeur": 20000.0
     }
   ],
@@ -2561,7 +2569,14 @@
       "hai": 25.6,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "texte": "Boston Dynamics ouvre un centre de formation robotique sur le Metaplant Hyundai aux \u00c9tats-Unis, tandis que Tesla franchit une \u00e9tape sur la ligne de production d'Optimus. La Cor\u00e9e du Sud d\u00e9ploie d\u00e9j\u00e0 des humano\u00efdes dans ses chantiers navals et son acier, portant les ventes mondiales \u00e0 7 000 unit\u00e9s en 2025. Les premiers pilotes industriels se structurent.",
+      "hai": 26.8,
+      "tendance": "\u2191",
+      "date_edito": ""
     }
   },
-  "generated": "2026-12-31T21:00:49.615018"
+  "generated": "2027-01-01T07:00:38.417490"
 }
