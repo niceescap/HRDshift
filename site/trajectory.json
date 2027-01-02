@@ -763,6 +763,10 @@
     {
       "date": "2027-01-01",
       "valeur": 26.3
+    },
+    {
+      "date": "2027-01-02",
+      "valeur": 23.2
     }
   ],
   "price": [
@@ -1236,6 +1240,10 @@
     },
     {
       "date": "2027-01-01",
+      "valeur": 20000.0
+    },
+    {
+      "date": "2027-01-02",
       "valeur": 20000.0
     }
   ],
@@ -2576,7 +2584,14 @@
       "hai": 26.8,
       "tendance": "\u2191",
       "date_edito": ""
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "texte": "Oppenheimer repousse les revenus d'Optimus \u00e0 2029 et Tesla encaisse des d\u00e9boires sur sa main robotis\u00e9e : la commercialisation du humanoid prend du retard. En parall\u00e8le, Hyundai ouvre un centre de formation d\u00e9di\u00e9 au robot de Boston Dynamics, pr\u00e9parant ses op\u00e9rateurs qualifi\u00e9s au d\u00e9ploiement. Les fondations industrielles se posent, patiemment.",
+      "hai": 23.2,
+      "tendance": "\u2193",
+      "date_edito": ""
     }
   },
-  "generated": "2027-01-01T21:00:37.995640"
+  "generated": "2027-01-02T07:00:40.482658"
 }
